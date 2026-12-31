@@ -33,7 +33,7 @@ The QR test-scan is not a stand-in: the tests load the same vendored jsQR file t
 
 ## Versions
 
-- Node 24.19.0, in GitHub's check and on every machine (`README.md`, Working on it).
+- Node 24.24.0, in GitHub's check and on every machine (`README.md`, Working on it).
 - Wrangler, and through it Cloudflare's runtime for the Worker tests, as pinned in
   `package.json`. Cloudflare picks its own runtime release in production, so the live Worker
   can run a newer one than the tests.

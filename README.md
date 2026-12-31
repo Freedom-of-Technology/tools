@@ -244,7 +244,7 @@ summary to copy lists what to fix and where.
 
 ## Working on it
 
-Install once, with Node 24.19.0 (what GitHub's check uses), then run the site:
+Install once, with Node 24.24.0 (what GitHub's check uses), then run the site:
 
     npm ci
     npm run dev       # the site at http://localhost:8787/tools/

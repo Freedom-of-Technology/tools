@@ -11,6 +11,9 @@
   },
   "devDependencies": {
     "acorn": "8.18.0",
-    "wrangler": "4.146.0"
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }
